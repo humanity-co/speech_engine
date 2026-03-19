@@ -2,7 +2,7 @@
 
 A state-of-the-art, custom-built Speech Recognition Engine using a Conformer-based Recurrent Neural Network Transducer (RNN-T) architecture.
 
-## 🎯 Features
+Features
 - **Multilingual Support**: Unified Acoustic Model natively supporting Marathi (`<mr>`), Hindi (`<hi>`), and English (`<en>`) using language tokens.
 - **High-Performance Architecture**: 
   - **Encoder**: Conformer (Convolution-augmented Transformer) for local and global acoustic feature representation.
@@ -44,7 +44,7 @@ pip install -r requirements.txt
 pip install https://github.com/kpu/kenlm/archive/master.zip
 ```
 
-## 🧠 Training the Engine
+##  Training the Engine
 
 ### 1. Download Datasets
 You can automatically download the OpenSLR datasets for Hindi and Marathi using the download script:
@@ -86,3 +86,6 @@ python scripts/evaluate.py \
     --vocab path/to/vocab.txt \
     --lang "<hi>"
 ```
+
+NOTE 
+due to larger in size , can't push .pt files if you need those either train the model or mail at "workmail.devang@gmail.com"
