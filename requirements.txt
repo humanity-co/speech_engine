@@ -1,0 +1,13 @@
+torch
+torchaudio
+numpy
+librosa
+jiwer
+soundfile
+tqdm
+pandas
+pyaudio
+webrtcvad
+transformers
+sentencepiece
+torchcodec

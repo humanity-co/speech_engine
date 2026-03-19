@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STT Multi-Lang Hub</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <h1>Speech <span class="accent">Engine</span></h1>
+            <p>High-End Multi-Lingual Transcription</p>
+        </header>
+
+        <div class="controls">
+            <div class="lang-selector">
+                <button class="lang-btn active" data-lang="hindi">Hindi</button>
+                <button class="lang-btn" data-lang="marathi">Marathi</button>
+                <button class="lang-btn" data-lang="english">English</button>
+            </div>
+            
+            <button id="record-btn" class="record-btn">
+                <div class="pulse"></div>
+                <span id="record-text">Start Listening</span>
+            </button>
+        </div>
+
+        <div class="vocal-viz">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <div class="main-display">
+            <div class="current-output">
+                <h3>Live Transcription</h3>
+                <p id="live-text" class="placeholder">Silence is golden...</p>
+            </div>
+            
+            <div class="history">
+                <h3>Log History</h3>
+                <div id="log-list" class="log-list">
+                    <!-- Logs will appear here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
